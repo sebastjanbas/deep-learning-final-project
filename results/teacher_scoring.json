@@ -1,0 +1,44 @@
+{
+  "teacher": {
+    "run_id": "T_lr3e-05_s0",
+    "lr": "3e-05",
+    "seed": 0,
+    "val_macro_f1": 0.7639,
+    "checkpoint": "checkpoints/T_lr3e-05_s0/best"
+  },
+  "train": {
+    "pred_class_frac": {
+      "negative": 0.333,
+      "neutral": 0.5111,
+      "positive": 0.1559
+    },
+    "mean_max_prob": 0.8959833979606628,
+    "macro_f1": 0.9073608587828388
+  },
+  "val": {
+    "pred_class_frac": {
+      "negative": 0.3427,
+      "neutral": 0.5019,
+      "positive": 0.1554
+    },
+    "mean_max_prob": 0.8682997226715088,
+    "macro_f1": 0.7638581563530854
+  },
+  "test": {
+    "pred_class_frac": {
+      "negative": 0.3361,
+      "neutral": 0.5003,
+      "positive": 0.1636
+    },
+    "mean_max_prob": 0.8728777766227722
+  },
+  "transfer": {
+    "pred_class_frac": {
+      "negative": 0.2732,
+      "neutral": 0.5203,
+      "positive": 0.2065
+    },
+    "mean_max_prob": 0.8703309893608093,
+    "n": 243187
+  }
+}

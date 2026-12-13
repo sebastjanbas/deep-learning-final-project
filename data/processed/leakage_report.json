@@ -1,0 +1,39 @@
+{
+  "autosentinews_rows": 256567,
+  "rows_matching_any_sentinews_doc": 10985,
+  "rows_matching_by_split": {
+    "train": 7696,
+    "test": 1660,
+    "val": 1648
+  },
+  "match_counts_by_key_type": {
+    "url": 10145,
+    "tail": 8971,
+    "head": 7250,
+    "full": 4403
+  },
+  "sentinews_docs_found_in_auto": {
+    "train": 7201,
+    "val": 1539,
+    "test": 1544
+  },
+  "sentinews_docs_total": {
+    "train": 7298,
+    "test": 1565,
+    "val": 1564
+  },
+  "removed_sentinews_rows": 10985,
+  "removed_short_rows": 1580,
+  "removed_duplicate_rows": 815,
+  "transfer_rows_final": 243187,
+  "transfer_rows_by_portal": {
+    "www.finance.si": 129247,
+    "www.dnevnik.si": 49668,
+    "www.zurnal24.si": 45318,
+    "www.rtvslo.si": 11339,
+    "www.24ur.com": 7615
+  },
+  "head_tail_chars": 300,
+  "boilerplate_keys_ignored": 396,
+  "min_chars": 200
+}

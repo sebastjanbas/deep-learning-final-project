@@ -1,0 +1,60 @@
+run_id,config,model,depth,mode,lr,seed,val_macro_f1,selected,notes,timestamp
+B0,B0,tfidf[word+char]+logreg,,gold,,,0.6438,1,C=1 class_weight=balanced,2026-12-11T10:23:11
+T_lr1e-05_s0,T,sloberta-12L,12,gold,1e-05,0,0.7596,0,epochs=3 bs=8x2,2026-12-12T03:19:08
+T_lr2e-05_s0,T,sloberta-12L,12,gold,2e-05,0,0.7545,0,epochs=3 bs=8x2,2026-12-12T03:31:09
+T_lr3e-05_s0,T,sloberta-12L,12,gold,3e-05,0,0.7639,1,epochs=3 bs=8x2,2026-12-12T03:43:58
+T_lr3e-05_s1,T,sloberta-12L,12,gold,3e-05,1,0.7550,1,epochs=3 bs=8x2,2026-12-12T03:57:30
+T_lr3e-05_s2,T,sloberta-12L,12,gold,3e-05,2,0.7534,1,epochs=3 bs=8x2,2026-12-12T04:10:35
+G4_lr3e-05_s0,G4,sloberta-4L,4,gold,3e-05,0,0.6843,1,epochs=8 bs=16x1 rows=7298 params=53921283,2026-12-12T06:22:14
+G4_lr5e-05_s0,G4,sloberta-4L,4,gold,5e-05,0,0.6728,0,epochs=8 bs=16x1 rows=7298 params=53921283,2026-12-12T06:34:22
+G4_lr0.0001_s0,G4,sloberta-4L,4,gold,0.0001,0,0.6801,0,epochs=8 bs=16x1 rows=7298 params=53921283,2026-12-12T06:46:15
+G4_lr3e-05_s1,G4,sloberta-4L,4,gold,3e-05,1,0.6892,1,epochs=8 bs=16x1 rows=7298 params=53921283,2026-12-12T06:58:23
+G4_lr3e-05_s2,G4,sloberta-4L,4,gold,3e-05,2,0.6795,1,epochs=8 bs=16x1 rows=7298 params=53921283,2026-12-12T07:10:43
+D4_lr3e-05_s0,D4,sloberta-4L,4,kd,3e-05,0,0.6962,0,epochs=8 bs=16x1 rows=7298 params=53921283,2026-12-13T00:38:51
+D4_lr5e-05_s0,D4,sloberta-4L,4,kd,5e-05,0,0.7032,1,epochs=8 bs=16x1 rows=7298 params=53921283,2026-12-13T00:39:20
+D4_lr0.0001_s0,D4,sloberta-4L,4,kd,0.0001,0,0.6872,0,epochs=8 bs=16x1 rows=7298 params=53921283,2026-12-13T00:39:47
+D4_lr5e-05_s1,D4,sloberta-4L,4,kd,5e-05,1,0.6998,1,epochs=8 bs=16x1 rows=7298 params=53921283,2026-12-13T00:40:15
+D4_lr5e-05_s2,D4,sloberta-4L,4,kd,5e-05,2,0.7026,1,epochs=8 bs=16x1 rows=7298 params=53921283,2026-12-13T00:40:40
+G2_lr3e-05_s0,G2,sloberta-2L,2,gold,3e-05,0,0.6603,1,epochs=8 bs=16x1 rows=7298 params=39745539,2026-12-13T00:42:12
+G2_lr5e-05_s0,G2,sloberta-2L,2,gold,5e-05,0,0.6564,0,epochs=8 bs=16x1 rows=7298 params=39745539,2026-12-13T00:42:38
+G2_lr0.0001_s0,G2,sloberta-2L,2,gold,0.0001,0,0.6404,0,epochs=8 bs=16x1 rows=7298 params=39745539,2026-12-13T00:43:03
+G2_lr3e-05_s1,G2,sloberta-2L,2,gold,3e-05,1,0.6535,1,epochs=8 bs=16x1 rows=7298 params=39745539,2026-12-13T00:43:28
+G2_lr3e-05_s2,G2,sloberta-2L,2,gold,3e-05,2,0.6615,1,epochs=8 bs=16x1 rows=7298 params=39745539,2026-12-13T00:43:53
+D2_lr3e-05_s0,D2,sloberta-2L,2,kd,3e-05,0,0.6668,0,epochs=8 bs=16x1 rows=7298 params=39745539,2026-12-13T00:44:19
+D2_lr5e-05_s0,D2,sloberta-2L,2,kd,5e-05,0,0.6720,1,epochs=8 bs=16x1 rows=7298 params=39745539,2026-12-13T00:44:44
+D2_lr0.0001_s0,D2,sloberta-2L,2,kd,0.0001,0,0.6594,0,epochs=8 bs=16x1 rows=7298 params=39745539,2026-12-13T00:46:40
+D2_lr5e-05_s1,D2,sloberta-2L,2,kd,5e-05,1,0.6676,1,epochs=8 bs=16x1 rows=7298 params=39745539,2026-12-13T00:48:23
+D2_lr5e-05_s2,D2,sloberta-2L,2,kd,5e-05,2,0.6553,1,epochs=8 bs=16x1 rows=7298 params=39745539,2026-12-13T00:50:04
+X4trial_lr3e-05_s0,X4trial,sloberta-4L,4,kd_transfer,3e-05,0,0.7272,0,epochs=1 bs=16x1 rows=122384 params=53921283,2026-12-13T00:55:19
+X4trial_lr5e-05_s0,X4trial,sloberta-4L,4,kd_transfer,5e-05,0,0.7289,1,epochs=1 bs=16x1 rows=122384 params=53921283,2026-12-13T00:59:43
+X4trial_lr0.0001_s0,X4trial,sloberta-4L,4,kd_transfer,0.0001,0,0.7265,0,epochs=1 bs=16x1 rows=122384 params=53921283,2026-12-13T01:04:50
+X4_lr5e-05_s0,X4,sloberta-4L,4,kd_transfer,5e-05,0,0.7505,1,epochs=1 bs=16x1 rows=301571 params=53921283,2026-12-13T01:15:27
+X4_lr5e-05_s1,X4,sloberta-4L,4,kd_transfer,5e-05,1,0.7524,1,epochs=1 bs=16x1 rows=301571 params=53921283,2026-12-13T01:27:40
+X4_lr5e-05_s2,X4,sloberta-4L,4,kd_transfer,5e-05,2,0.7498,1,epochs=1 bs=16x1 rows=301571 params=53921283,2026-12-13T01:39:49
+X2trial_lr3e-05_s0,X2trial,sloberta-2L,2,kd_transfer,3e-05,0,0.6979,0,epochs=1 bs=16x1 rows=122384 params=39745539,2026-12-13T01:42:42
+X2trial_lr5e-05_s0,X2trial,sloberta-2L,2,kd_transfer,5e-05,0,0.7064,0,epochs=1 bs=16x1 rows=122384 params=39745539,2026-12-13T01:45:36
+X2trial_lr0.0001_s0,X2trial,sloberta-2L,2,kd_transfer,0.0001,0,0.7118,1,epochs=1 bs=16x1 rows=122384 params=39745539,2026-12-13T01:48:25
+X2_lr0.0001_s0,X2,sloberta-2L,2,kd_transfer,0.0001,0,0.7390,1,epochs=1 bs=16x1 rows=301571 params=39745539,2026-12-13T01:54:48
+X2_lr0.0001_s1,X2,sloberta-2L,2,kd_transfer,0.0001,1,0.7349,1,epochs=1 bs=16x1 rows=301571 params=39745539,2026-12-13T02:01:14
+X2_lr0.0001_s2,X2,sloberta-2L,2,kd_transfer,0.0001,2,0.7317,1,epochs=1 bs=16x1 rows=301571 params=39745539,2026-12-13T02:07:45
+T_lr3e-05_s0-int8,T-int8,sloberta-12L-int8,12,gold,3e-05,0,0.7421,1,int8 106MB; fp32 val F1 0.7639; int8-vs-fp32 agree(200 val) nan,2026-12-12T18:48:28
+T_lr3e-05_s1-int8,T-int8,sloberta-12L-int8,12,gold,3e-05,1,0.7442,1,int8 106MB; fp32 val F1 0.7550; int8-vs-fp32 agree(200 val) nan,2026-12-12T18:52:49
+T_lr3e-05_s2-int8,T-int8,sloberta-12L-int8,12,gold,3e-05,2,0.7422,1,int8 106MB; fp32 val F1 0.7534; int8-vs-fp32 agree(200 val) nan,2026-12-12T18:57:08
+G4_lr3e-05_s0-int8,G4-int8,sloberta-4L-int8,4,gold,3e-05,0,0.6839,1,int8 52MB; fp32 val F1 0.6843; int8-vs-fp32 agree(200 val) nan,2026-12-12T18:58:37
+G4_lr3e-05_s1-int8,G4-int8,sloberta-4L-int8,4,gold,3e-05,1,0.6941,1,int8 52MB; fp32 val F1 0.6892; int8-vs-fp32 agree(200 val) nan,2026-12-12T19:00:05
+G4_lr3e-05_s2-int8,G4-int8,sloberta-4L-int8,4,gold,3e-05,2,0.6802,1,int8 52MB; fp32 val F1 0.6795; int8-vs-fp32 agree(200 val) nan,2026-12-12T19:01:34
+D4_lr5e-05_s0-int8,D4-int8,sloberta-4L-int8,4,kd,5e-05,0,0.6943,1,int8 52MB; fp32 val F1 0.7032; int8-vs-fp32 agree(200 val) nan,2026-12-12T19:03:02
+D4_lr5e-05_s1-int8,D4-int8,sloberta-4L-int8,4,kd,5e-05,1,0.6969,1,int8 52MB; fp32 val F1 0.6998; int8-vs-fp32 agree(200 val) nan,2026-12-12T19:04:31
+D4_lr5e-05_s2-int8,D4-int8,sloberta-4L-int8,4,kd,5e-05,2,0.7060,1,int8 52MB; fp32 val F1 0.7026; int8-vs-fp32 agree(200 val) nan,2026-12-12T19:06:00
+G2_lr3e-05_s0-int8,G2-int8,sloberta-2L-int8,2,gold,3e-05,0,0.6542,1,int8 38MB; fp32 val F1 0.6603; int8-vs-fp32 agree(200 val) nan,2026-12-12T19:06:46
+G2_lr3e-05_s1-int8,G2-int8,sloberta-2L-int8,2,gold,3e-05,1,0.6512,1,int8 38MB; fp32 val F1 0.6535; int8-vs-fp32 agree(200 val) nan,2026-12-12T19:07:31
+G2_lr3e-05_s2-int8,G2-int8,sloberta-2L-int8,2,gold,3e-05,2,0.6604,1,int8 38MB; fp32 val F1 0.6615; int8-vs-fp32 agree(200 val) nan,2026-12-12T19:08:17
+D2_lr5e-05_s0-int8,D2-int8,sloberta-2L-int8,2,kd,5e-05,0,0.6663,1,int8 38MB; fp32 val F1 0.6720; int8-vs-fp32 agree(200 val) nan,2026-12-12T19:09:03
+D2_lr5e-05_s1-int8,D2-int8,sloberta-2L-int8,2,kd,5e-05,1,0.6706,1,int8 38MB; fp32 val F1 0.6676; int8-vs-fp32 agree(200 val) nan,2026-12-12T19:09:48
+D2_lr5e-05_s2-int8,D2-int8,sloberta-2L-int8,2,kd,5e-05,2,0.6558,1,int8 38MB; fp32 val F1 0.6553; int8-vs-fp32 agree(200 val) nan,2026-12-12T19:10:34
+X4_lr5e-05_s0-int8,X4-int8,sloberta-4L-int8,4,kd_transfer,5e-05,0,0.7509,1,int8 52MB; fp32 val F1 0.7505; int8-vs-fp32 agree(200 val) nan,2026-12-12T19:12:02
+X4_lr5e-05_s1-int8,X4-int8,sloberta-4L-int8,4,kd_transfer,5e-05,1,0.7541,1,int8 52MB; fp32 val F1 0.7524; int8-vs-fp32 agree(200 val) nan,2026-12-12T19:13:31
+X4_lr5e-05_s2-int8,X4-int8,sloberta-4L-int8,4,kd_transfer,5e-05,2,0.7478,1,int8 52MB; fp32 val F1 0.7498; int8-vs-fp32 agree(200 val) nan,2026-12-12T19:14:59
+X2_lr0.0001_s0-int8,X2-int8,sloberta-2L-int8,2,kd_transfer,0.0001,0,0.7383,1,int8 38MB; fp32 val F1 0.7390; int8-vs-fp32 agree(200 val) nan,2026-12-12T19:15:45
+X2_lr0.0001_s1-int8,X2-int8,sloberta-2L-int8,2,kd_transfer,0.0001,1,0.7323,1,int8 38MB; fp32 val F1 0.7349; int8-vs-fp32 agree(200 val) nan,2026-12-12T19:16:31
+X2_lr0.0001_s2-int8,X2-int8,sloberta-2L-int8,2,kd_transfer,0.0001,2,0.7302,1,int8 38MB; fp32 val F1 0.7317; int8-vs-fp32 agree(200 val) nan,2026-12-12T19:17:16

@@ -1,0 +1,95 @@
+{
+  "max_len": 512,
+  "tokenizer": "/bench/models/sloberta-tokenizer",
+  "docs": "/bench/fixtures/bench_docs.json",
+  "models": [
+    {
+      "label": "B0-tfidf",
+      "type": "tfidf",
+      "url": "/bench/models/tfidf",
+      "layers": 0,
+      "params": 1560939,
+      "size_mb": 10.9
+    },
+    {
+      "label": "D2-int8",
+      "type": "onnx",
+      "run_id": "D2_lr5e-05_s0",
+      "variant": "int8",
+      "url": "/artifacts/onnx/D2_lr5e-05_s0/model_int8.onnx",
+      "layers": 2,
+      "params": 39745539,
+      "size_mb": 38.1
+    },
+    {
+      "label": "D4-int8",
+      "type": "onnx",
+      "run_id": "D4_lr5e-05_s0",
+      "variant": "int8",
+      "url": "/artifacts/onnx/D4_lr5e-05_s0/model_int8.onnx",
+      "layers": 4,
+      "params": 53921283,
+      "size_mb": 51.7
+    },
+    {
+      "label": "G2-int8",
+      "type": "onnx",
+      "run_id": "G2_lr3e-05_s0",
+      "variant": "int8",
+      "url": "/artifacts/onnx/G2_lr3e-05_s0/model_int8.onnx",
+      "layers": 2,
+      "params": 39745539,
+      "size_mb": 38.1
+    },
+    {
+      "label": "G4-int8",
+      "type": "onnx",
+      "run_id": "G4_lr3e-05_s0",
+      "variant": "int8",
+      "url": "/artifacts/onnx/G4_lr3e-05_s0/model_int8.onnx",
+      "layers": 4,
+      "params": 53921283,
+      "size_mb": 51.7
+    },
+    {
+      "label": "T-int8",
+      "type": "onnx",
+      "run_id": "T_lr3e-05_s0",
+      "variant": "int8",
+      "url": "/artifacts/onnx/T_lr3e-05_s0/model_int8.onnx",
+      "layers": 12,
+      "params": 110624259,
+      "size_mb": 106.3
+    },
+    {
+      "label": "T-fp32",
+      "type": "onnx",
+      "run_id": "T_lr3e-05_s0",
+      "variant": "fp32",
+      "url": "/artifacts/onnx/T_lr3e-05_s0/model_fp32.onnx",
+      "layers": 12,
+      "params": 110624259,
+      "size_mb": 422.2
+    },
+    {
+      "label": "X2-int8",
+      "type": "onnx",
+      "run_id": "X2_lr0.0001_s0",
+      "variant": "int8",
+      "url": "/artifacts/onnx/X2_lr0.0001_s0/model_int8.onnx",
+      "layers": 2,
+      "params": 39745539,
+      "size_mb": 38.1
+    },
+    {
+      "label": "X4-int8",
+      "type": "onnx",
+      "run_id": "X4_lr5e-05_s0",
+      "variant": "int8",
+      "url": "/artifacts/onnx/X4_lr5e-05_s0/model_int8.onnx",
+      "layers": 4,
+      "params": 53921283,
+      "size_mb": 51.7
+    }
+  ]
+}

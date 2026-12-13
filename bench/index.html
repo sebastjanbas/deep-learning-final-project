@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Slovene news sentiment — browser latency benchmark</title>
+  <!-- transformers.js imports onnxruntime by these bare names. Point them at the same local
+       WebAssembly build the benchmark uses, so the page loads only one copy of onnxruntime. -->
+  <script type="importmap">
+  { "imports": {
+      "onnxruntime-web/webgpu": "/bench/node_modules/onnxruntime-web/dist/ort.wasm.min.mjs",
+      "onnxruntime-common": "/bench/node_modules/onnxruntime-common/dist/esm/index.js"
+  } }
+  </script>
+  <link rel="icon" href="data:,">
+  <style>
+    body { font: 14px/1.4 -apple-system, system-ui, sans-serif; margin: 2rem; max-width: 1100px; }
+    table { border-collapse: collapse; margin-top: 1rem; }
+    th, td { padding: .3rem .7rem; border-bottom: 1px solid #ddd; text-align: right; }
+    th:first-child, td:first-child { text-align: left; }
+    #env { margin-top: 1rem; color: #444; }
+    #log { white-space: pre-wrap; font-family: ui-monospace, monospace; font-size: 12px; color: #444; }
+  </style>
+</head>
+<body>
+  <h1>Browser latency benchmark</h1>
+  <p>onnxruntime-web (WebAssembly), one document at a time. URL options:
+    <code>?threads=1&amp;warmup=20&amp;n=200&amp;models=B0-tfidf,X4-int8&amp;autostart=1</code></p>
+  <button id="start">Start</button>
+  <div id="env"></div>
+  <table id="table">
+    <thead><tr>
+      <th>model</th><th>size MB</th><th>params M</th><th>load ms</th>
+      <th>tokenize ms (median)</th><th>model ms (median)</th><th>model ms (p90)</th>
+      <th>end-to-end ms (median)</th><th>end-to-end ms (p90)</th>
+    </tr></thead>
+    <tbody></tbody>
+  </table>
+  <div id="log"></div>
+  <script type="module" src="./bench.js"></script>
+</body>
+</html>

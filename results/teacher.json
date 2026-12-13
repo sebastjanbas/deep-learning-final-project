@@ -1,0 +1,7 @@
+{
+  "run_id": "T_lr3e-05_s0",
+  "lr": "3e-05",
+  "seed": 0,
+  "val_macro_f1": 0.7639,
+  "checkpoint": "checkpoints/T_lr3e-05_s0/best"
+}

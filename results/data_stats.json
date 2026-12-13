@@ -1,0 +1,68 @@
+{
+  "tokenizer": "CamembertTokenizerFast",
+  "max_len": 512,
+  "sentinews": {
+    "n": 10427,
+    "mean": 426.8428119305649,
+    "median": 389.0,
+    "p90": 683.0,
+    "p99": 1155.7399999999998,
+    "max": 3461,
+    "frac_over_512": 0.28944087465234486
+  },
+  "sentinews_by_label": {
+    "negative": {
+      "n": 3337,
+      "mean": 442.6062331435421,
+      "median": 408.0,
+      "p90": 706.0,
+      "p99": 1260.0,
+      "max": 2375,
+      "frac_over_512": 0.32304465088402756
+    },
+    "neutral": {
+      "n": 5425,
+      "mean": 431.79705069124424,
+      "median": 394.0,
+      "p90": 685.0,
+      "p99": 1104.7600000000002,
+      "max": 2706,
+      "frac_over_512": 0.2965898617511521
+    },
+    "positive": {
+      "n": 1665,
+      "mean": 379.10750750750753,
+      "median": 333.0,
+      "p90": 623.0,
+      "p99": 1107.559999999998,
+      "max": 3461,
+      "frac_over_512": 0.1987987987987988
+    }
+  },
+  "transfer_sample10k": {
+    "n": 10000,
+    "mean": 511.7364,
+    "median": 395.0,
+    "p90": 1002.0,
+    "p99": 2229.01,
+    "max": 6295,
+    "frac_over_512": 0.348
+  },
+  "sentinews_label_counts": {
+    "test": {
+      "negative": 501,
+      "neutral": 814,
+      "positive": 250
+    },
+    "train": {
+      "negative": 2336,
+      "neutral": 3797,
+      "positive": 1165
+    },
+    "val": {
+      "negative": 500,
+      "neutral": 814,
+      "positive": 250
+    }
+  }
+}

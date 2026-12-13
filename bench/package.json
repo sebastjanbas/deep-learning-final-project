@@ -1,0 +1,11 @@
+{
+  "name": "sentiment-browser-bench",
+  "private": true,
+  "type": "module",
+  "description": "Browser latency benchmark (onnxruntime-web WASM) for the SloBERTa students and the TF-IDF baseline",
+  "dependencies": {
+    "@huggingface/transformers": "4.3.2",
+    "onnxruntime-web": "1.31.1",
+    "playwright-core": "1.66.0"
+  }
+}
